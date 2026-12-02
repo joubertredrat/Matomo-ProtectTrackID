@@ -1,1 +1,19 @@
-{}
+{
+    "ProtectTrackID": {
+        "BaseDescription": "영숫자로 구성된 기준 문자열",
+        "BaseHelp": "대문자 또는 소문자의 영숫자 문자열을 입력하세요. 기호는 허용되지 않습니다. 예: %1$s",
+        "BaseLabel": "기준 문자열",
+        "ErrMsgInvalidBase": "기준 문자열의 값이 잘못되었습니다. 입력값: %1$s.",
+        "ErrMsgInvalidLenght": "길이 값이 잘못되었습니다. %1$d~%2$d여야 하지만 %3$d이(가) 입력되었습니다.",
+        "ErrMsgInvalidSalt": "솔트 값이 잘못되었습니다. 입력값: %1$s.",
+        "LengthDescription": "해시 문자열 길이",
+        "LengthHelp": "%1$d~%2$d의 길이를 입력하세요. 예: 15",
+        "LengthLabel": "길이",
+        "PluginDescription": "기본 숫자 ID 대신 해시를 사용하여 idSite를 보호하는 옵션을 제공합니다.",
+        "ProtectTrackID": "Protect Track ID",
+        "SaltDescription": "siteId를 해싱할 솔트 문자열",
+        "SaltHelp": "최소 %1$d자의 긴 무작위 문자열을 입력하세요. 예: %2$s",
+        "SaltLabel": "솔트",
+        "SettingsDescription": "ProtectTrackID 설정입니다. 이 플러그인을 처음 사용한다면 설정하기 전에 https://github.com/joubertredrat/Matomo-ProtectTrackID 의 문서를 읽을 것을 강력히 권장합니다."
+    }
+}
