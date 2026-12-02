@@ -1,1 +1,19 @@
-{}
+{
+    "ProtectTrackID": {
+        "BaseDescription": "מחרוזת בסיס אלפאנומרית",
+        "BaseHelp": "יש להזין אותיות גדולות ו/או קטנות וספרות; סמלים אינם מותרים. דוגמה: %1$s",
+        "BaseLabel": "מחרוזת בסיס",
+        "ErrMsgInvalidBase": "ערך בסיס לא תקין, הוזן %1$s.",
+        "ErrMsgInvalidLenght": "ערך אורך לא תקין, נדרש ערך בין %1$d ל-%2$d, הוזן %3$d.",
+        "ErrMsgInvalidSalt": "ערך מלח לא תקין, הוזן %1$s.",
+        "LengthDescription": "גודל מחרוזת הגיבוב",
+        "LengthHelp": "יש להזין אורך בין %1$d ל-%2$d. דוגמה: 15",
+        "LengthLabel": "אורך",
+        "PluginDescription": "מספק אפשרות להגן על idSite באמצעות גיבוב במקום הערך המספרי המוגדר כברירת מחדל",
+        "ProtectTrackID": "הגנה על מזהה מעקב",
+        "SaltDescription": "מחרוזת מלח לגיבוב siteId",
+        "SaltHelp": "יש להזין מחרוזת אקראית ארוכה המכילה לפחות %1$d תווים. דוגמה: %2$s",
+        "SaltLabel": "מלח (Salt)",
+        "SettingsDescription": "הגדרות ProtectTrackID. אם זהו השימוש הראשון שלכם בתוסף, מומלץ בחום לקרוא את התיעוד בכתובת https://github.com/joubertredrat/Matomo-ProtectTrackID לפני ההגדרה."
+    }
+}
