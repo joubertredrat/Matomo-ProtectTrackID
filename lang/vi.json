@@ -1,1 +1,19 @@
-{}
+{
+    "ProtectTrackID": {
+        "BaseDescription": "Chuỗi cơ sở gồm chữ và số",
+        "BaseHelp": "Nhập chữ hoa và/hoặc chữ thường cùng chữ số; không cho phép ký hiệu. Ví dụ: %1$s",
+        "BaseLabel": "Chuỗi cơ sở",
+        "ErrMsgInvalidBase": "Giá trị chuỗi cơ sở không hợp lệ, đã nhập %1$s.",
+        "ErrMsgInvalidLenght": "Độ dài không hợp lệ, yêu cầu từ %1$d đến %2$d, đã nhập %3$d.",
+        "ErrMsgInvalidSalt": "Giá trị salt không hợp lệ, đã nhập %1$s.",
+        "LengthDescription": "Kích thước chuỗi băm",
+        "LengthHelp": "Nhập độ dài từ %1$d đến %2$d. Ví dụ: 15",
+        "LengthLabel": "Độ dài",
+        "PluginDescription": "Cung cấp tùy chọn bảo vệ idSite bằng giá trị băm thay cho giá trị số mặc định",
+        "ProtectTrackID": "Bảo vệ ID theo dõi",
+        "SaltDescription": "Chuỗi salt để băm siteId",
+        "SaltHelp": "Nhập một chuỗi ngẫu nhiên dài với ít nhất %1$d ký tự. Ví dụ: %2$s",
+        "SaltLabel": "Salt",
+        "SettingsDescription": "Thiết lập cho ProtectTrackID. Nếu mới sử dụng tiện ích này, bạn RẤT NÊN đọc tài liệu tại https://github.com/joubertredrat/Matomo-ProtectTrackID trước khi cấu hình."
+    }
+}
