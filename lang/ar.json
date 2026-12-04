@@ -1,1 +1,19 @@
-{}
+{
+    "ProtectTrackID": {
+        "BaseDescription": "سلسلة أساس أبجدية رقمية",
+        "BaseHelp": "أدخل سلسلة أبجدية رقمية بحروف كبيرة و/أو صغيرة، فالرموز غير مسموح بها. مثال: %1$s",
+        "BaseLabel": "سلسلة الأساس",
+        "ErrMsgInvalidBase": "قيمة غير صالحة لسلسلة الأساس، القيمة المُدخلة هي %1$s.",
+        "ErrMsgInvalidLenght": "قيمة غير صالحة للطول، المتوقع بين %1$d و%2$d، والقيمة المُدخلة هي %3$d.",
+        "ErrMsgInvalidSalt": "قيمة غير صالحة لقيمة التمليح، القيمة المُدخلة هي %1$s.",
+        "LengthDescription": "طول سلسلة التجزئة",
+        "LengthHelp": "أدخل طولًا بين %1$d و%2$d. مثال: 15",
+        "LengthLabel": "الطول",
+        "PluginDescription": "يوفّر خيارًا لحماية idSite باستخدام قيمة تجزئة بدلًا من القيمة الرقمية الافتراضية",
+        "ProtectTrackID": "Protect Track ID",
+        "SaltDescription": "سلسلة التمليح لتجزئة siteId",
+        "SaltHelp": "أدخل سلسلة عشوائية طويلة لا تقل عن %1$d محرفًا. مثال: %2$s",
+        "SaltLabel": "قيمة التمليح",
+        "SettingsDescription": "إعدادات ProtectTrackID. إذا كنت تستخدم هذه الإضافة للمرة الأولى، فيُوصى بشدة بقراءة التوثيق على https://github.com/joubertredrat/Matomo-ProtectTrackID قبل الإعداد."
+    }
+}
